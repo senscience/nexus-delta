@@ -180,7 +180,7 @@ POST /v1/views/{org_label}/{project_label}/{view_id}/_search
   {...}
 ```
 The supported payload is defined on the 
-@link:[ElasticSearch documentation](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search#operation-search-body-application-json){ open=new }
+@link:[ElasticSearch documentation](https://www.elastic.co/docs/api/elasticsearch/operation/operation-search#request-body){ open=new }
 
 The string `documents` is used as a prefix of the default ElasticSearch `view_id`
 

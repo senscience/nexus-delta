@@ -361,7 +361,7 @@ POST /v1/views/{org_label}/{project_label}/{view_id}/_search
 ```
 
 The supported payload is defined on the
-@link:[ElasticSearch documentation](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search#operation-search-body-application-json){
+@link:[ElasticSearch documentation](https://www.elastic.co/docs/api/elasticsearch/operation/operation-search#request-body){
 open=new }
 
 The string `documents` is used as a prefix of the main ElasticSearch view
@@ -381,7 +381,7 @@ Response
 
 Creates a point in time on the underlying index of the view to be used in further search requests.
 
-@link:[See the Elasticsearch documentation for more details](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-open-point-in-time)
+@link:[See the Elasticsearch documentation for more details](https://www.elastic.co/docs/api/elasticsearch/operation/operation-open-point-in-time)
 
 ```
 POST /v1/views/{org_label}/{project_label}/{view_id}/_pit?keep_alive={keep_alive}
@@ -402,7 +402,7 @@ Response
 
 Closes a point in time on the underlying index of the view when it is no longer used.
 
-@link:[See the Elasticsearch documentation for more details](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-open-point-in-time)
+@link:[See the Elasticsearch documentation for more details](https://www.elastic.co/docs/api/elasticsearch/operation/operation-open-point-in-time)
 
 ```
 DELETE /v1/views/{org_label}/{project_label}/{view_id}/_pit
@@ -419,7 +419,7 @@ GET /v1/views/{org_label}/{project_label}/{view_id}/_mapping
 ```
 
 Retrieves the view's
-@link:[ElasticSearch mapping](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-mapping){
+@link:[ElasticSearch mapping](https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-mapping){
 open=new }.
 
 **Example**

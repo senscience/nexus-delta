@@ -98,7 +98,7 @@ POST /v1/graph-analytics/{org_label}/{project_label}/_search
 
 Search documents that are in a given project's Graph Analytics view.
 
-The supported payload is defined on the @link:[ElasticSearch documentation](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search#operation-search-body-application-json){ open=new }.
+The supported payload is defined on the @link:[ElasticSearch documentation](https://www.elastic.co/docs/api/elasticsearch/operation/operation-search#request-body){ open=new }.
 
 **Example**
 
