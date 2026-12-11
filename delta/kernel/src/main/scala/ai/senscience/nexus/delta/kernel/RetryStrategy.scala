@@ -1,15 +1,14 @@
 package ai.senscience.nexus.delta.kernel
 
 import cats.effect.IO
+import cats.retry.RetryDetails.NextStep.{DelayAndRetry, GiveUp}
+import cats.retry.RetryPolicies.*
+import cats.retry.ResultHandler.retryOnSomeErrors
+import cats.retry.{retryingOnErrors, RetryDetails, RetryPolicies, RetryPolicy}
 import org.typelevel.log4cats.Logger
 import pureconfig.ConfigReader
 import pureconfig.error.CannotConvert
 import pureconfig.generic.semiauto.*
-import retry.retryingOnErrors
-import retry.RetryDetails.NextStep.{DelayAndRetry, GiveUp}
-import retry.RetryPolicies.*
-import retry.ResultHandler.retryOnSomeErrors
-import retry.{RetryDetails, RetryPolicies, RetryPolicy}
 
 import scala.concurrent.duration.FiniteDuration
 import scala.util.control.NonFatal

@@ -4,12 +4,12 @@ import ai.senscience.nexus.delta.kernel.RetryStrategyConfig.MaximumCumulativeDel
 import ai.senscience.nexus.delta.kernel.{Logger, RetryStrategy}
 import ai.senscience.nexus.testkit.scalatest.ce.CatsEffectEventually.logger
 import cats.effect.IO
+import cats.retry.RetryDetails.NextStep
 import org.scalactic.source.Position
 import org.scalatest.Assertions
 import org.scalatest.enablers.Retrying
 import org.scalatest.exceptions.TestFailedException
 import org.scalatest.time.Span
-import retry.RetryDetails.NextStep
 
 trait CatsEffectEventually { self: Assertions =>
   given ioRetrying: [T] => Retrying[IO[T]] = new Retrying[IO[T]] {
