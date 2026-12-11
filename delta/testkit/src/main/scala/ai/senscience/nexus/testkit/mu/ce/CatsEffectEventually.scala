@@ -4,8 +4,8 @@ import ai.senscience.nexus.delta.kernel.RetryStrategyConfig.MaximumCumulativeDel
 import ai.senscience.nexus.delta.kernel.{Logger, RetryStrategy}
 import ai.senscience.nexus.testkit.mu.ce.CatsEffectEventually.logger
 import cats.effect.IO
+import cats.retry.RetryDetails.NextStep
 import munit.{Assertions, CatsEffectAssertions, Location}
-import retry.RetryDetails.NextStep
 
 trait CatsEffectEventually { self: Assertions & CatsEffectAssertions =>
   extension [A](io: IO[A]) {
