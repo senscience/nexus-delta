@@ -2,20 +2,20 @@ addSbtPlugin("org.typelevel" % "sbt-tpolecat" % "0.5.7")
 
 addSbtPlugin("org.scalameta"    % "sbt-scalafmt"  % "2.6.2")
 addSbtPlugin("ch.epfl.scala"    % "sbt-scalafix"  % "0.14.10")
-addSbtPlugin("org.scoverage"    % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage"    % "sbt-scoverage" % "2.4.5")
 addSbtPlugin("com.timushev.sbt" % "sbt-updates"   % "0.7.1")
 
 addSbtPlugin("com.github.sbt" % "sbt-native-packager" % "1.13.0")
 addSbtPlugin("com.eed3si9n"   % "sbt-assembly"        % "2.5.0")
-addSbtPlugin("com.eed3si9n"   % "sbt-buildinfo"       % "0.13.2")
+addSbtPlugin("com.eed3si9n"   % "sbt-buildinfo"       % "0.14.0")
 
 addSbtPlugin("com.github.sbt"        % "sbt-site-paradox"           % "1.8.0")
 addSbtPlugin("com.lightbend.paradox" % "sbt-paradox"                % "0.11.1")
 addSbtPlugin("com.github.sbt"        % "sbt-paradox-material-theme" % "0.8.0")
 
-addSbtPlugin("com.github.sbt" % "sbt-dynver"     % "5.1.1")
+addSbtPlugin("com.github.sbt" % "sbt-dynver"     % "5.2.0")
 addSbtPlugin("com.github.sbt" % "sbt-ci-release" % "1.12.1")
 
 addSbtPlugin("pl.project13.scala" % "sbt-jmh" % "0.4.8")
 
-addSbtPlugin("io.gatling" % "gatling-sbt" % "4.20.2")
+addSbtPlugin("io.gatling" % "gatling-sbt" % "4.21.0")
